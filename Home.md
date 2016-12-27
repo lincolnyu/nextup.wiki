@@ -1,0 +1,1 @@
+Nextup is a light weighted .NET (portable) framework that provides data handling with scenario awareness.
